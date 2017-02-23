@@ -7,12 +7,12 @@ _If you are still with S9y **1.6** or **1.7** Series, please follow the update g
 Then manually append this line to your backend startpage url:
 `?serendipity[adminModule]=event_display&serendipity[adminAction]=update&serendipity[newVersion]=2.1-rc1`
 (as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f".
-Afterwards proceed with point "g"to "h"! Enable "d" at last._
+Afterwards resume with point "g" to "h"! Enable "d" at last._
 
 **Read and follow carefully:**
 
     a. Manually update the Serendipity Spartacus plugin file with the temporary styx-spartacus-up file (4) to solve some bugs and set the custom plugin load location option to this url (5).
-    b. Update the Autoupdater by Spartacus from the new location, currently this is v.1.3.7.
+    b. Update the Autoupdater by Spartacus from the new location, currently this is >= v.1.3.7.
     c. Klick somewhere else and then return to the plugin list page. Select events and search for the installed/updated autoupdater plugin. It now is configurable! The two new options are prefilled with the origin Serendipity github path. Change both to the new urls (6) and (7). This is important.
     d. Next, go to your Backend global "Configuration" - "General Settings" and enable the "autoupdate" option to search for "beta" releases.
     e. Now click the HOME top navigation button or the blog name to open your backend dashboard.
