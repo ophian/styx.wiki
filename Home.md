@@ -21,11 +21,11 @@ Afterwards proceed with point "g"to "h"! Enable "d" at last._
     h. Now, open up the global configuration again and see a new config option field inside "General Settings" to read the RELEASE file. Change it to the correct Styx path (8).
     i. From now on you are on the right track! The next short howto is about some important and recommended backend changes.
 
-[4] https://raw.githubusercontent.com/ophian/styx-spartacus-up/master/serendipity_event_spartacus.php
-[5] `https://raw.githubusercontent.com/ophian/additional_plugins/master/`
-[6] `https://github.com/ophian/styx/releases/download/`
-[7] `https://github.com/ophian/styx/releases/tag/`
-[8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
+* [4] https://raw.githubusercontent.com/ophian/styx-spartacus-up/master/serendipity_event_spartacus.php
+* [5] `https://raw.githubusercontent.com/ophian/additional_plugins/master/`
+*  [6] `https://github.com/ophian/styx/releases/download/`
+* [7] `https://github.com/ophian/styx/releases/tag/`
+* [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
 ***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for 4._)
 
