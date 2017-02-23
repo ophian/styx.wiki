@@ -1,4 +1,4 @@
-Welcome to the styx wiki!
+Welcome to the Styx wiki!
 
 **The important Upgraders HowTo - Step by Step:**
 _If not using Styx already, and having done that before..._
@@ -17,17 +17,17 @@ Afterwards proceed with point "g"to "h"! Enable "d" at last._
     d. Next, go to your Backend global "Configuration" - "General Settings" and enable the "autoupdate" option to search for "beta" releases.
     e. Now click the HOME top navigation button or the blog name to open your backend dashboard.
     f. It will now show you that an upgrade is available. Upgrade to Serendipity Styx Edition. Follow the routine. Don't forget, if it gets stuck, just reload the page. Very easy!
-    g. When all is done, upgrade all other plugin updates via Spartacus, since some of them rely on Styx changes!
+    g. Open up the Spartacus plugin configuration and set this url [5] to the custom mirror field. This enables to fetch the Styx additional plugin repository, highly recommended. When all is done, upgrade all other plugin updates via Spartacus, since some of them rely on Styx changes!
     h. Now, open up the global configuration again and see a new config option field inside "General Settings" to read the RELEASE file. Change it to the correct Styx path (8).
     i. From now on you are on the right track! The next short howto is about some important and recommended backend changes.
 
 * [4] https://raw.githubusercontent.com/ophian/styx-spartacus-up/master/serendipity_event_spartacus.php
 * [5] `https://raw.githubusercontent.com/ophian/additional_plugins/master/`
-*  [6] `https://github.com/ophian/styx/releases/download/`
+* [6] `https://github.com/ophian/styx/releases/download/`
 * [7] `https://github.com/ophian/styx/releases/tag/`
 * [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
-***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for 4._)
+***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for 4._). The Styx 2.1 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
 
 **The hitchhikers guide to Styx Backend tuning:**
 
