@@ -1,13 +1,14 @@
 Welcome to the Styx wiki!
 
-**The important Upgraders HowTo - Step by Step:**
-_If not using Styx already, and having done that before..._
+**The important Upgraders HowTo - Step by Step Guide:**
 
-_If you are still with S9y **1.6** or **1.7** Series, please follow the update guide points "a" to "c". 
-Then manually append this line to your backend startpage url:
+(_If not using Styx already, and having done that before..._)
+
+* _If you are still with S9y **1.6** or **1.7** Series, please follow the update guide points "a" to "c"._
+* _Then manually append this line to your backend startpage url:
 `?serendipity[adminModule]=event_display&serendipity[adminAction]=update&serendipity[newVersion]=2.1-rc1`
-(as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f".
-Afterwards resume with point "g" to "h"! Enable "d" at last._
+(as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f"._
+* _Afterwards resume with point "g" to "h"! Enable "d" at last._
 
 **Read and follow carefully:**
 
