@@ -7,7 +7,7 @@ Welcome to the Styx wiki!
 * _If you are still with S9y **1.6** or **1.7** Series, please follow the update guide points "a" to "c"._
 * _Then manually append this line to your backend startpage url:
 `?serendipity[adminModule]=event_display&serendipity[adminAction]=update&serendipity[newVersion]=2.1.0`
-(as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f". The new version string, ie. '2.1.0', has to match the zip files version string, ie 'serendipity-2.1.0.zip'!_
+(as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f". The new version string, ie. '2.1.0', has to match the zip files version string, ie. 'serendipity-2.1.0.zip'!_
 * _Afterwards resume with point "g" to "h"! Enable "d" at last._
 
 **Read and follow carefully:**
