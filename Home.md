@@ -52,6 +52,6 @@ Welcome to the Styx wiki!
 
 You will notice the last three may be activated or not by your needs only. _Why this at all?_ Since this is one of the best pair-order options for the entry form, making it appear nice and smooth, without taking too much of the available place. You will notice, when opening up the entry form.  If you don't have it installed, go and install it via Spartacus.
 
-Styx new **modemaintain** and **changelog** event plugins are available, pluged as **Maintenance Widgets**. Upgraders have to install them via Spartacus themselves. And at last, you should read the Styx ChangeLog. This can (then) be done easily via the Backends Maintenance page. :) Definitely!
+Styx new **modemaintain** and **changelog** event plugins are available, plugged as **Maintenance Widgets**. Upgraders have to install them via Spartacus themselves. And at last, you should read the Styx ChangeLog. This can (then) be done easily via the Backends Maintenance page. :) Definitely!
 
 There is some more..., but this may be it for the moment! Have fun!
