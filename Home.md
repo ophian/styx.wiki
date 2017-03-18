@@ -30,7 +30,7 @@ Welcome to the Styx wiki!
 
 ***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). The Styx 2.1 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
 
-**The hitchhikers guide to Styx Backend tuning:**
+### The hitchhikers guide to Styx Backend tuning:
 
    1. Open up your `Personal Preferences`. See the force popup options is prefilled with `links`. This means, the info button on the dashboard now opens some links embedded to the dashboard and another quick info hello box. If you like it, keep it. My preferred method here is: `links,categories,tags`.
    2. Option `WYSIWYG Editor enabled?` Why not! It definitely is a good one! And even better with the additional CKEditor Plus plugin.
