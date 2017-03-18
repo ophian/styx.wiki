@@ -1,6 +1,6 @@
 Welcome to the Styx wiki!
 
-**The important Upgraders HowTo - Step by Step Guide:**
+## The important Upgraders HowTo - Step by Step Guide:
 
 (_If not using Styx already, and having done that before..._)
 
@@ -28,7 +28,7 @@ Welcome to the Styx wiki!
 * [7] `https://github.com/ophian/styx/releases/tag/`
 * [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
-***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for 4._). The Styx 2.1 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
+***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). The Styx 2.1 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
 
 **The hitchhikers guide to Styx Backend tuning:**
 
@@ -51,4 +51,7 @@ Welcome to the Styx wiki!
       - Active / Inactive Custom Fields
 
 You will notice the last three may be activated or not by your needs only. _Why this at all?_ Since this is one of the best pair-order options for the entry form, making it appear nice and smooth, without taking too much of the available place. You will notice, when opening up the entry form.  If you don't have it installed, go and install it via Spartacus.
+
+Styx new **modemaintain** and **changelog** event plugins are available, pluged as **Maintenance Widgets**. Upgraders have to install them via Spartacus themselves. And at last, you should read the Styx ChangeLog. This can (then) be done easily via the Backends Maintenance page. :) Definitely!
+
 There is some more..., but this may be it for the moment! Have fun!
