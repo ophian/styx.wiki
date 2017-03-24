@@ -14,12 +14,12 @@ Welcome to the Styx wiki!
 
     a. Manually update the Serendipity Spartacus plugin file with the temporary styx-spartacus-up file (4) to solve some bugs and set the custom plugin load location option to this url (5).
     b. Update the Autoupdater by Spartacus from the new location, currently this is >= v.1.3.7.
-    c. Klick somewhere else and then return to the plugin list page. Select events and search for the installed/updated autoupdater plugin. It now is configurable! The two new options are prefilled with the origin Serendipity github path. Change both to the new urls (6) and (7). This is important.
-    d. Next, go to your Backend global "Configuration" - "General Settings" and enable the "autoupdate" option to search for "beta" releases.
+    c. Click somewhere else and then return to the plugin list page. Select events and search for the installed/updated autoupdater plugin. It now is configurable! The two new options are prefilled with the origin Serendipity github path. Change both to the new urls (6) and (7). Version 1.4.0 has this already preset. This is important.
+    d. Next, go to your Backend global "Configuration" - "General Settings" and enable the "autoupdate" option to search for "beta" releases. This as well gives you RC and full release versions.
     e. Now click the HOME top navigation button or the blog name to open your backend dashboard.
-    f. It will now show you that an upgrade is available. Upgrade to Serendipity Styx Edition. Follow the routine. Don't forget, if it gets stuck, just reload the page. Very easy!
-    g. Open up the Spartacus plugin configuration and set this url [5] to the custom mirror field. This enables to fetch the Styx additional plugin repository, highly recommended. When all is done, upgrade all other plugin updates via Spartacus, since some of them rely on Styx changes!
-    h. Now, open up the global configuration again and see a new config option field inside "General Settings" to read the RELEASE file. Change it to the correct Styx path (8).
+    f. It will now (or later *) show you that an upgrade is available. (*) If that has run before, it might show you an old update version for another ~6 hours. Upgrade to Serendipity Styx Edition. Follow the routine. Don't forget, if it gets stuck, just try to reload the upgrade page. Very easy!
+    g. Open up the Spartacus plugin configuration and set this url [5] to the custom mirror field. This enables to fetch the Styx additional plugin repository, highly recommended. When all is done, upgrade all other plugin updates via Spartacus, since some of them rely on Styx changes! Styx 2.1.0 and up have this already preset.
+    h. Now, open up the global configuration again and see a new config option field inside "General Settings" to read the RELEASE file. Change it to the correct Styx path (8). Styx 2.1.0 and up have this already preset.
     i. From now on you are on the right track! The next short howto is about some important and recommended backend changes.
 
 * [4] https://raw.githubusercontent.com/ophian/styx-spartacus-up/master/serendipity_event_spartacus.php
@@ -28,16 +28,17 @@ Welcome to the Styx wiki!
 * [7] `https://github.com/ophian/styx/releases/tag/`
 * [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
-***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). The Styx 2.1 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
+***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). The Styx 2.1.0 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
 
 ### The hitchhikers guide to Styx Backend tuning:
 
    1. Open up your `Personal Preferences`. See the force popup options is prefilled with `links`. This means, the info button on the dashboard now opens some links embedded to the dashboard and another quick info hello box. If you like it, keep it. My preferred method here is: `links,categories,tags`.
-   2. Option `WYSIWYG Editor enabled?` Why not! It definitely is a good one! And even better with the additional CKEditor Plus plugin.
+   2. Option `WYSIWYG Editor enabled?` Why not! It definitely is a good one! And it is even better with the additional CKEditor Plus plugin installed.
    3. Option `Default Dashboard Widgets?` My recommendation is: Set it to **NO**. It spares some enormous place on the dashboard and the comment administrations is even better done via sidebar comment link.
-   4. In your Backend `Themes`, change to use the recommended **Styx** Backend. This also helps to remember that you have Styx on board!
-   5. _Upgraders_, check if  `Configuration` - `Image Conversion Settings` - `Thumbnail max size` option is set to `400`. This is the default since Serendipity 2.0. In addition you might want to change exiting thumb images in `Maintenance`.
-   6. Open up the configuration of the `entryproperties` event plugin. Change the movable item boxes to this **new pair** order: 
+   4. If you want to get informed about plugin updates on the dashbord in future, install the event "plugup" plugin and check the depending option in the "spartacus" event plugin.
+   5. In your Backend `Themes`, change to use the recommended **Styx** Backend. This also helps to remember that you have Styx on board!
+   6. _Upgraders_, check if  `Configuration` - `Image Conversion Settings` - `Thumbnail max size` option is set to `400`. This is the default since Serendipity 2.0. In addition you might want to change exiting thumb images in `Maintenance`.
+   7. Open up the configuration of the `entryproperties` event plugin. Change the movable item boxes to this **new pair** order: 
       - Active Mark this entry as a Sticky Post
       - Active Empty movable grouping grid-(space-)box
       - Active Author
@@ -46,8 +47,8 @@ Welcome to the Styx wiki!
       - Active Hide content in RSS
       - Active Entries can be read by
       - Active Disable Markup plugins for this entry:
-      - Active / Inactive Read permission: Group
       - Active / Inactive Read permission: Author
+      - Active / Inactive Read permission: Group
       - Active / Inactive Custom Fields
 
 You will notice the last three may be activated or not by your needs only. _Why this at all?_ Since this is one of the best pair-order options for the entry form, making it appear nice and smooth, without taking too much of the available place. You will notice, when opening up the entry form.  If you don't have it installed, go and install it via Spartacus.
