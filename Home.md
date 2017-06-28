@@ -9,6 +9,7 @@ Welcome to the Styx wiki!
 `?serendipity[adminModule]=event_display&serendipity[adminAction]=update&serendipity[newVersion]=2.2.0`
 (as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f". The new version string, ie. '2.2.0', has to match the zip files version string, ie. 'serendipity-2.2.0.zip', which also has to match the searched docs/RELEASE file version string!_
 * _Afterwards resume with point "g" to "h"! Enable "d" at last._
+* If you upgrade an existing Serendipity **2.1.x** it would make sense to **downgrade** your version first in the serendipity_config.inc.php and in the serendipity_config_local.inc.php files, to get all the recommended upgrade tasks in need for Styx on upgrade (see a-h steps).
 
 **Read and follow carefully:**
 
