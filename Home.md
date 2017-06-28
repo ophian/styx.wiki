@@ -9,7 +9,7 @@ Welcome to the Styx wiki!
 `?serendipity[adminModule]=event_display&serendipity[adminAction]=update&serendipity[newVersion]=2.2.0`
 (as a 1-liner) and hit ENTER - This will start the autoupdate upgrade routine. You are now at the 2cd half of upgrade guide point "f". The new version string, ie. '2.2.0', has to match the zip files version string, ie. 'serendipity-2.2.0.zip', which also has to match the searched docs/RELEASE file version string!_
 * _Afterwards resume with point "g" to "h"! Enable "d" at last._
-* If you upgrade an existing Serendipity **2.1.x** it would make sense to **downgrade** your version first in the serendipity_config.inc.php and in the serendipity_config_local.inc.php files, to get all the recommended upgrade tasks in need for Styx on upgrade (see a-h steps).
+* On the other hand, if you upgrade an existing Serendipity **2.1.x** it makes sense to **downgrade** your version first in the serendipity_config.inc.php and in the serendipity_config_local.inc.php files, to get all the recommended upgrade tasks in need for Styx on upgrade (see a-h steps).
 
 **Read and follow carefully:**
 
@@ -29,7 +29,7 @@ Welcome to the Styx wiki!
 * [7] `https://github.com/ophian/styx/releases/tag/`
 * [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
-***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). ***Update:*** With the Styx 2.1.0 release, Styx will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for **new** installations. Newer versions of the Serendipity Autoupdater from this repository already have [6] and [7] preset for **new** installations.
+***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). ["**Update:**"] With the Styx 2.1.0 release ++, Styx has the Spartacus custom mirror g.[5] and general setting h.[8] already preset for **new** installations. Newer versions of the Serendipity Autoupdater from this repository already also have [6] and [7] preset for **new** installations.
 
 ### The hitchhikers guide to Styx Backend tuning:
 
