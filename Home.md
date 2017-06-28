@@ -28,13 +28,13 @@ Welcome to the Styx wiki!
 * [7] `https://github.com/ophian/styx/releases/tag/`
 * [8] `https://raw.githubusercontent.com/ophian/styx/master/docs/RELEASE`
 
-***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). The Styx 2.1.0 release will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for new installations.
+***Please attend:*** Fresh Styx installs will have to set the urls too; In this mentioned order! (_Except step a. for [4]._). ***Update:*** With the Styx 2.1.0 release, Styx will have the Spartacus custom mirror g.[5] and general setting h.[8] already preset for **new** installations. Newer versions of the Serendipity Autoupdater from this repository already have [6] and [7] preset for **new** installations.
 
 ### The hitchhikers guide to Styx Backend tuning:
 
-   1. Open up your `Personal Preferences`. See the force popup options is prefilled with `links`. This means, the info button on the dashboard now opens some links embedded to the dashboard and another quick info hello box. If you like it, keep it. My preferred method here is: `links,categories,tags`.
+   1. Open up your `Personal Preferences`. See the force popup options is prefilled with `links`. This means, the info button on the dashboard now opens some links embedded to the dashboard and another quick info hello box. If you like it, keep it. My preferred method here is: `links,categories,tags`. You'll notice the difference in the entry form.
    2. Option `WYSIWYG Editor enabled?` Why not! It definitely is a good one! And it is even better with the additional CKEditor Plus plugin installed.
-   3. Option `Default Dashboard Widgets?` My recommendation is: Set it to **NO**. It spares some enormous place on the dashboard and the comment administrations is even better done via sidebar comment link.
+   3. Option `Default Dashboard Widgets?` My recommendation is: Set it to **NO**. It spares some enormous place on the dashboard and the comment administrations is even better done via sidebar comment link. And it gives you some additional support, with from Styx 2.1.0+.
    4. If you want to get informed about plugin updates on the dashbord in future, install the event "plugup" plugin and check the depending option in the "spartacus" event plugin.
    5. In your Backend `Themes`, change to use the recommended **Styx** Backend. This also helps to remember that you have Styx on board!
    6. _Upgraders_, check if  `Configuration` - `Image Conversion Settings` - `Thumbnail max size` option is set to `400`. This is the default since Serendipity 2.0. In addition you might want to change exiting thumb images in `Maintenance`.
