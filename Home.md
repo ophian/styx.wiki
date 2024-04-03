@@ -5,6 +5,10 @@ Welcome to the Styx wiki!
 For Serendipity Styx visit the [Styx Website](https://ophian.github.io/) which is much more in shape and up-to-date.
 For the english speakers go to the [Help Center](https://ophian.github.io/hc/en/) or being able to read the german language have a look into the Serendipity Styx [Book](https://ophian.github.io/book/).
 
+## This Wiki migration is outdated (and just for archive). Please instead read installation/migration notes on websites help center !
+
+------------------------------------------------------------------------------------------------------------------
+
 ## The important Upgraders HowTo - Step by Step Guide:
 
 (_If not using Styx already, and having done that before..._)
